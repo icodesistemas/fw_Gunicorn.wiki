@@ -1,6 +1,7 @@
 Luego de realizar los comando básicos (startporject, startapp) debemos realizar una configuración en el archivo settings.php que se encuentra dentro del directorio de tu proyecto.
 
 **Configurando las apps de tu proyecto**
+
 En el settings existe una constante APP_INSTALL con la siguiente estructura:
 
 define('APP_INSTALL',serialize([
@@ -18,6 +19,7 @@ define('APP_INSTALL',serialize([
 **NOTA:** fw_Gunicorn por defecto crea las apps con la primera letra en mayúscula, al momento de escribirla en la constante APP_INSTALL debe colocarla como el framework la creo.
 
 **Configurando el nombre de dominio donde se ejecutará tu proyecto**
+
 En el settins.php de tu proyecto está la constante DOMAIN_NAME. Ésta constante define la url que se usará en el explorador web para correr el proyecto. tenga en consideración que está en su local y no hace uso de VirtualHost, es decir su modo de correr el proyecto es: http://localhost/miproyecto, entonces la constante estaria de la siguiente manera:
 
 define('DOMAIN_NAME', 'http://localhost/miproyecto');
