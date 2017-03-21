@@ -5,15 +5,20 @@ Luego de realizar los comando básicos (startporject, startapp) debemos realizar
 En el settings existe una constante APP_INSTALL con la siguiente estructura:
 
 define('APP_INSTALL',serialize([
+
     'fw_Gunicorn.applications.login',
+
 
 ]));
 
 en ella colocarás todas las apps que componen tu proyecto. por ejemplo si en mi proyecto tengo una app llamada web_site entonces la constante APP_INSTALL quedaría de la siguiente forma.
 
 define('APP_INSTALL',serialize([
+
     'fw_Gunicorn.applications.login',
+
     'apps.Website'
+
 ]));
 
 **NOTA:** fw_Gunicorn por defecto crea las apps con la primera letra en mayúscula, al momento de escribirla en la constante APP_INSTALL debe colocarla como el framework la creo.
